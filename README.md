@@ -1,3 +1,5 @@
+<p><a href="https://squper.com/"><img src="assets/squper-mark.png" alt="Squper" width="96" height="96"></a></p>
+
 # SQUPER 2050
 
 ## Global AI-First Commerce Infrastructure
